@@ -4378,19 +4378,22 @@ Right-click to edit`,onClick:()=>XP(e,t.gcode)});a.addEventListener(`contextmenu
       <div class="kerf-monetize" id="kerf-vault-box">
         
         <div class="kerf-gear">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#5A5E5B;">Recommended Maker Gear (Affiliate / Partner Links)</div>
-          <a class="kerf-gear-link" href="https://bambulab.com/" target="_blank" rel="noopener sponsored"><span><strong>Bambu Lab A1 Mini</strong> — Fast beginner 3D printer</span><span>↗</span></a>
-          <a class="kerf-gear-link" href="https://www.xtool.com/" target="_blank" rel="noopener sponsored"><span><strong>xTool Laser Cutters</strong> — Desktop diode &amp; CO2 lasers</span><span>↗</span></a>
-          <a class="kerf-gear-link" href="https://www.prusa3d.com/" target="_blank" rel="noopener sponsored"><span><strong>Prusament PLA / PETG</strong> — Tight-tolerance filament</span><span>↗</span></a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#5A5E5B;">Useful Maker Gear (independent links, no affiliation)</div>
+          <a class="kerf-gear-link" href="https://bambulab.com/" target="_blank" rel="noopener"><span><strong>Bambu Lab A1 Mini</strong> — Fast beginner 3D printer</span><span>↗</span></a>
+          <a class="kerf-gear-link" href="https://www.xtool.com/" target="_blank" rel="noopener"><span><strong>xTool Laser Cutters</strong> — Desktop diode &amp; CO2 lasers</span><span>↗</span></a>
+          <a class="kerf-gear-link" href="https://www.prusa3d.com/" target="_blank" rel="noopener"><span><strong>Prusament PLA / PETG</strong> — Tight-tolerance filament</span><span>↗</span></a>
         </div>
       </div>
 
       <div class="kerf-footer">
-        <div><strong>Kerf</strong> · Independent UK Sole Trader Studio · 100% client-side offline CAD.</div>
+        <div><strong>Kerf</strong> · Operated by a UK sole trader trading as Kerf · Free, 100% client-side offline CAD.</div>
         <div>
-          Built on Apache-2.0 <a href="./NOTICE" target="_blank">DabbleCAD (DJMcNewgent)</a> ·
-          <a href="./LICENSE" target="_blank">Apache-2.0 License</a> ·
-          <a href="./CHANGES.md" target="_blank">Changes</a>
+          Built on Apache-2.0 <a href="./NOTICE" target="_blank" rel="noopener">DabbleCAD (DJMcNewgent)</a> ·
+          <a href="./LICENSE" target="_blank" rel="noopener">Apache-2.0 License</a> ·
+          <a href="./CHANGES.md" target="_blank" rel="noopener">Changes</a> ·
+          <a href="./privacy.html">Privacy</a> ·
+          <a href="./terms.html">Terms</a> ·
+          <a href="./terms.html#trader">Contact</a>
         </div>
       </div>
     </div>
