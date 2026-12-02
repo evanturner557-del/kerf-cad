@@ -10,3 +10,6 @@ Kerf is a rebranded, browser-first distribution of DabbleCAD (Copyright © 2026 
 - `package.json`: Removed Electron desktop packaging devDependencies for pure static web build.
 
 All original Apache-2.0 `LICENSE` and `NOTICE` files are preserved verbatim.
+
+## 2 December 2026 — site closed
+- Replaced the live studio (`index.html`) and the Tinkercad alternative landing page with a closure page that links to Dowelby (https://dowelby.pages.dev/) and refreshes there after five seconds. Privacy, terms and 404 pages updated to say Kerf has closed. Upstream LICENSE, NOTICE and THIRD_PARTY_NOTICES.md are unchanged.
